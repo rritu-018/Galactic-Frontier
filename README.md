@@ -9,6 +9,12 @@ omarchy theme install https://github.com/rritu-018/Galactic-Frontier
 omarchy theme set "Galactic Frontier"
 ```
 
+## Previews
+
+Desktop preview: `preview.png`
+
+Background preview sheet: `previews/backgrounds.jpg`
+
 ## Included backgrounds
 
 The MP4 files provide moving live wallpapers. The JPG is a still background.
