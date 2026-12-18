@@ -9,18 +9,17 @@ omarchy theme install https://github.com/rritu-018/Galactic-Frontier
 omarchy theme set "Galactic Frontier"
 ```
 
+## Backgrounds
 
-## Wallpapers
-
-Add two to four landscape images, at least 1920x1080, to `backgrounds/`. Name them in order, for example:
+The theme includes these backgrounds:
 
 ```text
-backgrounds/1-tatooine.jpg
-backgrounds/2-nebula.jpg
-backgrounds/3-hoth.jpg
+backgrounds/kylo-ren-frozen.mp4
+backgrounds/star-wars-space.mp4
+backgrounds/stormtrooper.jpg
 ```
 
-Then apply or cycle to a wallpaper with:
+Cycle to the next background with:
 
 ```bash
 omarchy theme bg next
